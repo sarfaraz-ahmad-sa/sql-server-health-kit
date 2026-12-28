@@ -30,6 +30,7 @@ Every script is plain T-SQL that you can read before you run it. No stored proce
 | 08 | [`08-failed-jobs.sql`](scripts/08-failed-jobs.sql) | SQL Agent jobs that failed in the last 7 days |
 | 09 | [`09-wait-stats.sql`](scripts/09-wait-stats.sql) | Top server wait types with percentage of total wait time |
 | 10 | [`10-top-tables.sql`](scripts/10-top-tables.sql) | Largest tables by rows and disk space |
+| 11 | [`11-query-store-top-queries.sql`](scripts/11-query-store-top-queries.sql) | Query Store historical top queries by average duration (SQL Server 2016+, Query Store enabled) |
 
 ## Quick start
 
@@ -62,6 +63,7 @@ If you are not `sysadmin`, ask your DBA to grant the minimum permission needed.
 | Weekly | 04 — Slow queries | Review the top CPU consumers and tune the worst queries |
 | Weekly | 05 — Missing indexes | Test suggested indexes in a non-production copy first |
 | Weekly | 06 — Index fragmentation | Rebuild/reorganize only indexes above the threshold |
+| Weekly | 11 — Query Store | Review historical top queries and plan regressions |
 | Monthly | 09 — Wait stats | Identify the dominant wait category before changing anything |
 
 ## Safety notes
@@ -80,6 +82,12 @@ You can run these scripts manually, or automate the safe ones with SQL Server Ag
 - Save each script as a `.sql` file in your DBA toolbox.
 - Create an Agent job that runs `sqlcmd -S <server> -d <database> -i 02-backup-status.sql -o backup-report.txt`.
 - Email the output or store it in a monitoring table.
+
+## Documentation
+
+- [docs/interpreting-results.md](docs/interpreting-results.md) — what to look for in each script's output
+- [CHANGELOG.md](CHANGELOG.md) — release history
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how to add or improve a script
 
 ## Contributing
 
