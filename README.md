@@ -103,5 +103,8 @@ Suggestions and improvements are welcome:
 
 ## More from Sarfaraz
 
+- [mysql-health-kit](https://github.com/sarfaraz-ahmad-sa/mysql-health-kit) — the same idea for MySQL and MariaDB
+- [env-doctor](https://github.com/sarfaraz-ahmad-sa/env-doctor) — read-only PHP CLI that catches Laravel `.env` production mistakes
+- [laravel-production-checklist](https://github.com/sarfaraz-ahmad-sa/laravel-production-checklist) — pre-release checklist and deploy guides for Laravel
 - [OpenReportOps](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) — open-source reporting analysis toolkit with an MCP server for AI assistants
 - [Profile](https://github.com/sarfaraz-ahmad-sa) · [Portfolio](https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/)
